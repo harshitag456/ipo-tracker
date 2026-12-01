@@ -1,63 +1,7 @@
 {
-  "lastUpdated": "2026-11-30T12:39:21.623Z",
+  "lastUpdated": "2026-12-01T20:09:22.394Z",
   "source": "nseindia.com",
   "ipos": [
-    {
-      "symbol": "FOODLINK",
-      "id": "foodlink-f-b-holdings-india-limited",
-      "company": "Foodlink F&B Holdings (India) Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "open",
-      "priceBand": {
-        "min": 181,
-        "max": 191
-      },
-      "lotSize": 78,
-      "issueSizeCr": 192,
-      "openDate": "2026-11-26",
-      "closeDate": "2026-11-30",
-      "allotmentDate": "2026-12-01",
-      "listingDate": "2026-12-03",
-      "gmp": null,
-      "subscription": {
-        "qib": 1.7837143055652054,
-        "nii": 2.8915286886496574,
-        "bnii": 2.7265531457914163,
-        "snii": 3.2214801137678664,
-        "retail": 7.098348978121298,
-        "total": 3.0787443402970847
-      }
-    },
-    {
-      "symbol": "AIRPRO",
-      "id": "airpro-technology-india-limited",
-      "company": "Airpro Technology India Limited",
-      "exchange": "NSE SME",
-      "board": "SME",
-      "sector": "—",
-      "status": "open",
-      "priceBand": {
-        "min": 990,
-        "max": 990
-      },
-      "lotSize": 0,
-      "issueSizeCr": 3600000,
-      "openDate": "2026-11-27",
-      "closeDate": "2026-12-01",
-      "allotmentDate": "2026-12-02",
-      "listingDate": "2026-12-04",
-      "gmp": null,
-      "subscription": {
-        "qib": 0,
-        "nii": 0,
-        "bnii": null,
-        "snii": null,
-        "retail": null,
-        "total": 0
-      }
-    },
     {
       "symbol": "MATANGI",
       "id": "matangi-rubber-limited",
@@ -65,7 +9,7 @@
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
-      "status": "upcoming",
+      "status": "open",
       "priceBand": {
         "min": 163,
         "max": 172
@@ -78,12 +22,12 @@
       "listingDate": "2026-12-08",
       "gmp": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "bnii": null,
-        "snii": null,
-        "retail": null,
-        "total": 0
+        "qib": 10.51696961993136,
+        "nii": 11.391416792634327,
+        "bnii": 10.068304246255325,
+        "snii": 14.037641885392333,
+        "retail": 8.345106256669753,
+        "total": 9.618419593195064
       }
     },
     {
@@ -93,7 +37,7 @@
       "exchange": "NSE SME",
       "board": "SME",
       "sector": "—",
-      "status": "upcoming",
+      "status": "open",
       "priceBand": {
         "min": 175,
         "max": 180
@@ -106,10 +50,10 @@
       "listingDate": "2026-12-08",
       "gmp": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "bnii": null,
-        "snii": null,
+        "qib": 0,
+        "nii": 0,
+        "bnii": 0,
+        "snii": 0,
         "retail": null,
         "total": 0
       }
@@ -127,7 +71,7 @@
         "max": 65
       },
       "lotSize": 225,
-      "issueSizeCr": 27000000,
+      "issueSizeCr": 18909900,
       "openDate": "2026-12-02",
       "closeDate": "2026-12-04",
       "allotmentDate": "2026-12-07",
@@ -169,6 +113,146 @@
         "retail": null,
         "total": 0
       }
+    },
+    {
+      "symbol": "ENCUBE",
+      "id": "encube-ethicals-limited",
+      "company": "Encube Ethicals Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "upcoming",
+      "priceBand": {
+        "min": 625,
+        "max": 657
+      },
+      "lotSize": 22,
+      "issueSizeCr": 2830,
+      "openDate": "2026-12-03",
+      "closeDate": "2026-12-07",
+      "allotmentDate": "2026-12-08",
+      "listingDate": "2026-12-10",
+      "gmp": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "bnii": null,
+        "snii": null,
+        "retail": null,
+        "total": 0
+      }
+    },
+    {
+      "symbol": "TRAVELPLUS",
+      "id": "travelstack-tech-limited",
+      "company": "Travelstack Tech Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "upcoming",
+      "priceBand": {
+        "min": 166,
+        "max": 175
+      },
+      "lotSize": 85,
+      "issueSizeCr": 200,
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "allotmentDate": "2026-12-09",
+      "listingDate": "2026-12-11",
+      "gmp": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "bnii": null,
+        "snii": null,
+        "retail": null,
+        "total": 0
+      }
+    },
+    {
+      "symbol": "INFINIUM",
+      "id": "infinium-pharmachem-limited",
+      "company": "Infinium Pharmachem Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 302,
+        "max": 302
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-02",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "PFC2026",
+      "id": "power-finance-corporation-limited",
+      "company": "Power Finance Corporation Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-01",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "876TACA36",
+      "id": "tata-capital-limited",
+      "company": "Tata Capital Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-01",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "SPECTSTM",
+      "id": "spectrum-talent-management-limited",
+      "company": "Spectrum Talent Management Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 58,
+        "max": 58
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-01",
+      "gmp": null,
+      "subscription": null
     },
     {
       "symbol": "MAHACOAL",
@@ -276,27 +360,6 @@
       "subscription": null
     },
     {
-      "symbol": "PFC2026",
-      "id": "power-finance-corporation-limited",
-      "company": "Power Finance Corporation Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-11-19",
-      "gmp": null,
-      "subscription": null
-    },
-    {
       "symbol": "840TCHFL31",
       "id": "tata-capital-housing-finance-limited",
       "company": "Tata Capital Housing Finance Limited",
@@ -335,27 +398,6 @@
       "closeDate": null,
       "allotmentDate": null,
       "listingDate": "2026-11-18",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "8565TACA30",
-      "id": "tata-capital-limited",
-      "company": "Tata Capital Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-11-16",
       "gmp": null,
       "subscription": null
     },
@@ -423,16 +465,16 @@
       "subscription": null
     },
     {
-      "symbol": "MAXENGS",
-      "id": "maxwell-engineering-solutions-limited",
-      "company": "Maxwell Engineering Solutions Limited",
+      "symbol": "HGSINDIALT",
+      "id": "hgs-india-limited",
+      "company": "HGS (India) Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 158,
-        "max": 158
+        "min": 120,
+        "max": 120
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -444,16 +486,16 @@
       "subscription": null
     },
     {
-      "symbol": "HGSINDIALT",
-      "id": "hgs-india-limited",
-      "company": "HGS (India) Limited",
+      "symbol": "MAXENGS",
+      "id": "maxwell-engineering-solutions-limited",
+      "company": "Maxwell Engineering Solutions Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 120,
-        "max": 120
+        "min": 158,
+        "max": 158
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -633,16 +675,16 @@
       "subscription": null
     },
     {
-      "symbol": "PARASHLTH",
-      "id": "paras-healthcare-limited",
-      "company": "Paras Healthcare Limited",
+      "symbol": "JPL",
+      "id": "jio-platforms-limited",
+      "company": "Jio Platforms Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 693,
-        "max": 693
+        "min": 1119,
+        "max": 1119
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -654,16 +696,16 @@
       "subscription": null
     },
     {
-      "symbol": "JPL",
-      "id": "jio-platforms-limited",
-      "company": "Jio Platforms Limited",
+      "symbol": "PARASHLTH",
+      "id": "paras-healthcare-limited",
+      "company": "Paras Healthcare Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 1119,
-        "max": 1119
+        "min": 693,
+        "max": 693
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1368,16 +1410,16 @@
       "subscription": null
     },
     {
-      "symbol": "BMISL",
-      "id": "bench-mark-infotech-services-limited",
-      "company": "Bench Mark Infotech Services Limited",
+      "symbol": "HIMALAYAN",
+      "id": "himalayan-solar-limited",
+      "company": "Himalayan Solar Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 110,
-        "max": 110
+        "min": 103,
+        "max": 103
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1389,16 +1431,16 @@
       "subscription": null
     },
     {
-      "symbol": "HIMALAYAN",
-      "id": "himalayan-solar-limited",
-      "company": "Himalayan Solar Limited",
+      "symbol": "BMISL",
+      "id": "bench-mark-infotech-services-limited",
+      "company": "Bench Mark Infotech Services Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 103,
-        "max": 103
+        "min": 110,
+        "max": 110
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1452,27 +1494,6 @@
       "subscription": null
     },
     {
-      "symbol": "ELEVATE",
-      "id": "elevate-campuses-limited",
-      "company": "Elevate Campuses Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 362,
-        "max": 362
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-09-30",
-      "gmp": null,
-      "subscription": null
-    },
-    {
       "symbol": "ARMEE",
       "id": "armee-infotech-limited",
       "company": "ArMee Infotech Limited",
@@ -1504,6 +1525,27 @@
       "priceBand": {
         "min": 185,
         "max": 185
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-09-30",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "ELEVATE",
+      "id": "elevate-campuses-limited",
+      "company": "Elevate Campuses Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 362,
+        "max": 362
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1704,16 +1746,16 @@
       "subscription": null
     },
     {
-      "symbol": "JSIPL",
-      "id": "jindal-supreme-india-limited",
-      "company": "Jindal Supreme (India) Limited",
+      "symbol": "SSRETAIL",
+      "id": "ss-retail-limited",
+      "company": "SS Retail Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 93,
-        "max": 93
+        "min": 424,
+        "max": 424
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1725,16 +1767,16 @@
       "subscription": null
     },
     {
-      "symbol": "SSRETAIL",
-      "id": "ss-retail-limited",
-      "company": "SS Retail Limited",
+      "symbol": "JSIPL",
+      "id": "jindal-supreme-india-limited",
+      "company": "Jindal Supreme (India) Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 424,
-        "max": 424
+        "min": 93,
+        "max": 93
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1784,6 +1826,27 @@
       "closeDate": null,
       "allotmentDate": null,
       "listingDate": "2026-09-18",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "KARAMTARA",
+      "id": "karamtara-engineering-limited",
+      "company": "Karamtara Engineering Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 254,
+        "max": 254
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-09-17",
       "gmp": null,
       "subscription": null
     },
@@ -1882,27 +1945,6 @@
       "priceBand": {
         "min": 339,
         "max": 339
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-09-17",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "KARAMTARA",
-      "id": "karamtara-engineering-limited",
-      "company": "Karamtara Engineering Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 254,
-        "max": 254
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -5383,6 +5425,48 @@
       "subscription": null
     },
     {
+      "symbol": "AIRPRO",
+      "id": "airpro-technology-india-limited",
+      "company": "Airpro Technology India Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": null,
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "FOODLINK",
+      "id": "foodlink-f-b-holdings-india-limited",
+      "company": "Foodlink F&B Holdings (India) Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": null,
+      "gmp": null,
+      "subscription": null
+    },
+    {
       "symbol": "SHREESIDHI",
       "id": "shree-siddhivinayak-greentech-industries-limited",
       "company": "Shree Siddhivinayak Greentech Industries Limited",
@@ -5720,8 +5804,8 @@
     },
     {
       "symbol": "PKH",
-      "id": "pkh-ventures-limited",
-      "company": "PKH Ventures Limited",
+      "id": "pkh-ventures-limited-issue-withdrawn",
+      "company": "PKH Ventures Limited - Issue Withdrawn",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
@@ -5741,8 +5825,8 @@
     },
     {
       "symbol": "PKH",
-      "id": "pkh-ventures-limited-issue-withdrawn",
-      "company": "PKH Ventures Limited - Issue Withdrawn",
+      "id": "pkh-ventures-limited",
+      "company": "PKH Ventures Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
