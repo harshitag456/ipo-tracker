@@ -1,35 +1,7 @@
 {
-  "lastUpdated": "2026-12-07T12:25:00.513Z",
+  "lastUpdated": "2026-12-08T02:25:22.872Z",
   "source": "nseindia.com",
   "ipos": [
-    {
-      "symbol": "ENCUBE",
-      "id": "encube-ethicals-limited",
-      "company": "Encube Ethicals Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "open",
-      "priceBand": {
-        "min": 625,
-        "max": 657
-      },
-      "lotSize": 22,
-      "issueSizeCr": 2830,
-      "openDate": "2026-12-03",
-      "closeDate": "2026-12-07",
-      "allotmentDate": "2026-12-08",
-      "listingDate": "2026-12-10",
-      "gmp": null,
-      "subscription": {
-        "qib": 226.36091885620584,
-        "nii": 62.91361061894637,
-        "bnii": 73.84033575478384,
-        "snii": 41.06016034727144,
-        "retail": 7.861739647666296,
-        "total": 81.74745536233726
-      }
-    },
     {
       "symbol": "INTEGRIS",
       "id": "integris-medtech-limited",
@@ -233,13 +205,13 @@
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
-      "status": "upcoming",
+      "status": "open",
       "priceBand": {
         "min": 225,
         "max": 240
       },
       "lotSize": 60,
-      "issueSizeCr": 6396000,
+      "issueSizeCr": 4513200,
       "openDate": "2026-12-08",
       "closeDate": "2026-12-10",
       "allotmentDate": "2026-12-11",
@@ -261,7 +233,7 @@
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
-      "status": "upcoming",
+      "status": "open",
       "priceBand": {
         "min": 211,
         "max": 222
@@ -272,6 +244,34 @@
       "closeDate": "2026-12-10",
       "allotmentDate": "2026-12-11",
       "listingDate": "2026-12-15",
+      "gmp": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "bnii": null,
+        "snii": null,
+        "retail": null,
+        "total": 0
+      }
+    },
+    {
+      "symbol": "INCRDFIN",
+      "id": "incred-holdings-limited",
+      "company": "InCred Holdings Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "upcoming",
+      "priceBand": {
+        "min": 123,
+        "max": 130
+      },
+      "lotSize": 115,
+      "issueSizeCr": 750,
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "allotmentDate": "2026-12-14",
+      "listingDate": "2026-12-16",
       "gmp": null,
       "subscription": {
         "qib": null,
@@ -337,6 +337,48 @@
         "retail": null,
         "total": 0
       }
+    },
+    {
+      "symbol": "MATANGI",
+      "id": "matangi-rubber-limited",
+      "company": "Matangi Rubber Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 172,
+        "max": 172
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-08",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "AJPACK",
+      "id": "a-j-packaging-limited",
+      "company": "A J Packaging Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 180,
+        "max": 180
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-08",
+      "gmp": null,
+      "subscription": null
     },
     {
       "symbol": "AIRPRO",
@@ -1620,16 +1662,16 @@
       "subscription": null
     },
     {
-      "symbol": "RUNWALENTR",
-      "id": "runwal-enterprises-limited",
-      "company": "Runwal Enterprises Limited",
+      "symbol": "GERMAN",
+      "id": "german-green-steel-and-power-limited",
+      "company": "German Green Steel and Power Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 305,
-        "max": 305
+        "min": 139,
+        "max": 139
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1662,16 +1704,16 @@
       "subscription": null
     },
     {
-      "symbol": "GERMAN",
-      "id": "german-green-steel-and-power-limited",
-      "company": "German Green Steel and Power Limited",
+      "symbol": "RUNWALENTR",
+      "id": "runwal-enterprises-limited",
+      "company": "Runwal Enterprises Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 139,
-        "max": 139
+        "min": 305,
+        "max": 305
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -5656,6 +5698,27 @@
       "subscription": null
     },
     {
+      "symbol": "ENCUBE",
+      "id": "encube-ethicals-limited",
+      "company": "Encube Ethicals Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": null,
+      "gmp": null,
+      "subscription": null
+    },
+    {
       "symbol": "MONOMARK",
       "id": "monomark-engineering-india-limited",
       "company": "Monomark Engineering (India) Limited",
@@ -5687,48 +5750,6 @@
       "priceBand": {
         "min": 0,
         "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": null,
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "MATANGI",
-      "id": "matangi-rubber-limited",
-      "company": "Matangi Rubber Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 99,
-        "max": 99
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": null,
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "AJPACK",
-      "id": "a-j-packaging-limited",
-      "company": "A J Packaging Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 191,
-        "max": 191
       },
       "lotSize": 0,
       "issueSizeCr": 0,
