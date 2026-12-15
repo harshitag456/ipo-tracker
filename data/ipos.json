@@ -1,119 +1,7 @@
 {
-  "lastUpdated": "2026-12-14T18:13:17.680Z",
+  "lastUpdated": "2026-12-15T22:24:50.283Z",
   "source": "nseindia.com",
   "ipos": [
-    {
-      "symbol": "FIBE",
-      "id": "social-worth-technologies-limited",
-      "company": "Social Worth Technologies Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "open",
-      "priceBand": {
-        "min": 170,
-        "max": 179
-      },
-      "lotSize": 83,
-      "issueSizeCr": 750,
-      "openDate": "2026-12-10",
-      "closeDate": "2026-12-14",
-      "allotmentDate": "2026-12-15",
-      "listingDate": "2026-12-17",
-      "gmp": null,
-      "subscription": {
-        "qib": 7.369535961959421,
-        "nii": 2.092833018137036,
-        "bnii": 2.545832719794304,
-        "snii": 1.1868333917324139,
-        "retail": 0.5837306182039629,
-        "total": 2.793782484142089
-      }
-    },
-    {
-      "symbol": "LALBABA",
-      "id": "lalbaba-engineering-limited",
-      "company": "Lalbaba Engineering Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "open",
-      "priceBand": {
-        "min": 400,
-        "max": 422
-      },
-      "lotSize": 35,
-      "issueSizeCr": 680,
-      "openDate": "2026-12-10",
-      "closeDate": "2026-12-14",
-      "allotmentDate": "2026-12-15",
-      "listingDate": "2026-12-17",
-      "gmp": null,
-      "subscription": {
-        "qib": 141.11189199094437,
-        "nii": 67.07743123061013,
-        "bnii": 73.5789183040331,
-        "snii": 54.074457083764216,
-        "retail": 16.0421468459152,
-        "total": 62.71250137834228
-      }
-    },
-    {
-      "symbol": "ATOMBERG",
-      "id": "atomberg-technologies-limited",
-      "company": "Atomberg Technologies Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "open",
-      "priceBand": {
-        "min": 120,
-        "max": 127
-      },
-      "lotSize": 118,
-      "issueSizeCr": 425,
-      "openDate": "2026-12-11",
-      "closeDate": "2026-12-15",
-      "allotmentDate": "2026-12-16",
-      "listingDate": "2026-12-18",
-      "gmp": null,
-      "subscription": {
-        "qib": 1.0777089544070002,
-        "nii": 39.362860021932,
-        "bnii": 39.628815054812755,
-        "snii": 38.83094995617049,
-        "retail": 30.361705161379593,
-        "total": 16.78749520752873
-      }
-    },
-    {
-      "symbol": "PRISMOYO",
-      "id": "oravel-stays-limited",
-      "company": "Oravel Stays Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "open",
-      "priceBand": {
-        "min": 12,
-        "max": 13
-      },
-      "lotSize": 1153,
-      "issueSizeCr": 3350,
-      "openDate": "2026-12-11",
-      "closeDate": "2026-12-15",
-      "allotmentDate": "2026-12-16",
-      "listingDate": "2026-12-18",
-      "gmp": null,
-      "subscription": {
-        "qib": 0.8171337509704389,
-        "nii": 0.40439349156021137,
-        "bnii": 0.31886423328619196,
-        "snii": 0.5754520087211801,
-        "retail": 1.3262440183054571,
-        "total": 0.8011076394847836
-      }
-    },
     {
       "symbol": "ADD",
       "id": "alps-digital-devices-limited",
@@ -121,7 +9,7 @@
       "exchange": "NSE SME",
       "board": "SME",
       "sector": "—",
-      "status": "upcoming",
+      "status": "open",
       "priceBand": {
         "min": 112,
         "max": 118
@@ -134,10 +22,10 @@
       "listingDate": "2026-12-22",
       "gmp": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "bnii": null,
-        "snii": null,
+        "qib": 0,
+        "nii": 0,
+        "bnii": 0,
+        "snii": 0,
         "retail": null,
         "total": 0
       }
@@ -149,7 +37,7 @@
       "exchange": "NSE SME",
       "board": "SME",
       "sector": "—",
-      "status": "upcoming",
+      "status": "open",
       "priceBand": {
         "min": 184,
         "max": 194
@@ -162,10 +50,10 @@
       "listingDate": "2026-12-22",
       "gmp": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "bnii": null,
-        "snii": null,
+        "qib": 0,
+        "nii": 0,
+        "bnii": 0,
+        "snii": 0,
         "retail": null,
         "total": 0
       }
@@ -225,6 +113,328 @@
         "retail": null,
         "total": 0
       }
+    },
+    {
+      "symbol": "APPLCONTNR",
+      "id": "appl-containers-limited",
+      "company": "APPL Containers Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "upcoming",
+      "priceBand": {
+        "min": 774,
+        "max": 819
+      },
+      "lotSize": 18,
+      "issueSizeCr": 3745000,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "bnii": null,
+        "snii": null,
+        "retail": null,
+        "total": 0
+      }
+    },
+    {
+      "symbol": "CARLINDIA",
+      "id": "carlsberg-india-limited",
+      "company": "Carlsberg India Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "upcoming",
+      "priceBand": {
+        "min": 404,
+        "max": 425
+      },
+      "lotSize": 35,
+      "issueSizeCr": 86418887,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "bnii": null,
+        "snii": null,
+        "retail": null,
+        "total": 0
+      }
+    },
+    {
+      "symbol": "HOTELPOLO",
+      "id": "hotel-polo-towers-limited",
+      "company": "Hotel Polo Towers Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "upcoming",
+      "priceBand": {
+        "min": 255,
+        "max": 268
+      },
+      "lotSize": 55,
+      "issueSizeCr": 250,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "bnii": null,
+        "snii": null,
+        "retail": null,
+        "total": 0
+      }
+    },
+    {
+      "symbol": "UJINPHARMA",
+      "id": "ujin-pharma-limited",
+      "company": "Ujin Pharma Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "upcoming",
+      "priceBand": {
+        "min": 145,
+        "max": 153
+      },
+      "lotSize": 90,
+      "issueSizeCr": 19151400,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "bnii": null,
+        "snii": null,
+        "retail": null,
+        "total": 0
+      }
+    },
+    {
+      "symbol": "INCRDFIN",
+      "id": "incred-holdings-limited",
+      "company": "InCred Holdings Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 130,
+        "max": 130
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-16",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "VERITASFIN",
+      "id": "veritas-finance-limited",
+      "company": "Veritas Finance Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 351,
+        "max": 351
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-16",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "9AEL29",
+      "id": "adani-enterprises-limited",
+      "company": "Adani Enterprises Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 1000,
+        "max": 1000
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-16",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "ACOL",
+      "id": "aditya-creative-ornaments-limited",
+      "company": "Aditya Creative Ornaments Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 106,
+        "max": 106
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-16",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "9AEL29",
+      "id": "adani-enterprises-limited",
+      "company": "Adani Enterprises Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 1000,
+        "max": 1000
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-16",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "9AEL29",
+      "id": "adani-enterprises-limited",
+      "company": "Adani Enterprises Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 1000,
+        "max": 1000
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-16",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "129DCCL28A",
+      "id": "dar-credit-capital-limited",
+      "company": "Dar Credit & Capital Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 100000,
+        "max": 100000
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-16",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "9AEL29",
+      "id": "adani-enterprises-limited",
+      "company": "Adani Enterprises Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 1000,
+        "max": 1000
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-16",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "MEHTAHITEC",
+      "id": "mehta-hitech-industries-limited",
+      "company": "Mehta Hitech Industries Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 240,
+        "max": 240
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-15",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "MILEGEARS",
+      "id": "milestone-gears-limited",
+      "company": "Milestone Gears Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 222,
+        "max": 222
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-15",
+      "gmp": null,
+      "subscription": null
     },
     {
       "symbol": "GUJVICTORY",
@@ -374,16 +584,16 @@
       "subscription": null
     },
     {
-      "symbol": "TRAVELPLUS",
-      "id": "travelstack-tech-limited",
-      "company": "Travelstack Tech Limited",
+      "symbol": "INTEGRIS",
+      "id": "integris-medtech-limited",
+      "company": "Integris Medtech Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 175,
-        "max": 175
+        "min": 473,
+        "max": 473
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -416,16 +626,16 @@
       "subscription": null
     },
     {
-      "symbol": "INTEGRIS",
-      "id": "integris-medtech-limited",
-      "company": "Integris Medtech Limited",
+      "symbol": "TRAVELPLUS",
+      "id": "travelstack-tech-limited",
+      "company": "Travelstack Tech Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 473,
-        "max": 473
+        "min": 175,
+        "max": 175
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1046,27 +1256,6 @@
       "subscription": null
     },
     {
-      "symbol": "13DCCL29A",
-      "id": "dar-credit-capital-limited",
-      "company": "Dar Credit & Capital Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 10000,
-        "max": 10000
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-11-09",
-      "gmp": null,
-      "subscription": null
-    },
-    {
       "symbol": "HGSINDIALT",
       "id": "hgs-india-limited",
       "company": "HGS (India) Limited",
@@ -1193,16 +1382,16 @@
       "subscription": null
     },
     {
-      "symbol": "SFCTECH",
-      "id": "sfc-environmental-technologies-limited",
-      "company": "SFC Environmental Technologies Limited",
+      "symbol": "BLSPOLY",
+      "id": "bls-polymers-limited",
+      "company": "BLS Polymers Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 330,
-        "max": 330
+        "min": 150,
+        "max": 150
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1214,16 +1403,16 @@
       "subscription": null
     },
     {
-      "symbol": "BLSPOLY",
-      "id": "bls-polymers-limited",
-      "company": "BLS Polymers Limited",
+      "symbol": "SFCTECH",
+      "id": "sfc-environmental-technologies-limited",
+      "company": "SFC Environmental Technologies Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 150,
-        "max": 150
+        "min": 330,
+        "max": 330
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1277,16 +1466,16 @@
       "subscription": null
     },
     {
-      "symbol": "JPL",
-      "id": "jio-platforms-limited",
-      "company": "Jio Platforms Limited",
+      "symbol": "PARASHLTH",
+      "id": "paras-healthcare-limited",
+      "company": "Paras Healthcare Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 1119,
-        "max": 1119
+        "min": 693,
+        "max": 693
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1298,16 +1487,16 @@
       "subscription": null
     },
     {
-      "symbol": "PARASHLTH",
-      "id": "paras-healthcare-limited",
-      "company": "Paras Healthcare Limited",
+      "symbol": "JPL",
+      "id": "jio-platforms-limited",
+      "company": "Jio Platforms Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 693,
-        "max": 693
+        "min": 1119,
+        "max": 1119
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1340,16 +1529,16 @@
       "subscription": null
     },
     {
-      "symbol": "ZETWERK",
-      "id": "zetwerk-manufacturing-businesses-limited",
-      "company": "Zetwerk Manufacturing Businesses Limited",
+      "symbol": "SMT",
+      "id": "sahajanand-medical-technologies-limited",
+      "company": "Sahajanand Medical Technologies Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 151,
-        "max": 151
+        "min": 344,
+        "max": 344
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1361,16 +1550,16 @@
       "subscription": null
     },
     {
-      "symbol": "SMT",
-      "id": "sahajanand-medical-technologies-limited",
-      "company": "Sahajanand Medical Technologies Limited",
+      "symbol": "TONBO",
+      "id": "tonbo-imaging-india-limited",
+      "company": "Tonbo Imaging India Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 344,
-        "max": 344
+        "min": 700,
+        "max": 700
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1403,16 +1592,16 @@
       "subscription": null
     },
     {
-      "symbol": "TONBO",
-      "id": "tonbo-imaging-india-limited",
-      "company": "Tonbo Imaging India Limited",
+      "symbol": "ZETWERK",
+      "id": "zetwerk-manufacturing-businesses-limited",
+      "company": "Zetwerk Manufacturing Businesses Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
       "status": "listed",
       "priceBand": {
-        "min": 700,
-        "max": 700
+        "min": 151,
+        "max": 151
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -5523,69 +5712,6 @@
       "subscription": null
     },
     {
-      "symbol": "ADANIENPP1",
-      "id": "adani-enterprises-limited",
-      "company": "Adani Enterprises Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 450,
-        "max": 450
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-02-10",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "ADANIENPP1",
-      "id": "adani-enterprises-limited",
-      "company": "Adani Enterprises Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 450,
-        "max": 450
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-02-10",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "ADANIENPP1",
-      "id": "adani-enterprises-limited",
-      "company": "Adani Enterprises Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 450,
-        "max": 450
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-02-10",
-      "gmp": null,
-      "subscription": null
-    },
-    {
       "symbol": "CKKRETAIL",
       "id": "c-k-k-retail-mart-limited",
       "company": "C K K Retail Mart Limited",
@@ -5796,9 +5922,9 @@
       "subscription": null
     },
     {
-      "symbol": "VERITASFIN",
-      "id": "veritas-finance-limited",
-      "company": "Veritas Finance Limited",
+      "symbol": "PRISMOYO",
+      "id": "oravel-stays-limited",
+      "company": "Oravel Stays Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
@@ -5817,9 +5943,9 @@
       "subscription": null
     },
     {
-      "symbol": "INCRDFIN",
-      "id": "incred-holdings-limited",
-      "company": "InCred Holdings Limited",
+      "symbol": "ATOMBERG",
+      "id": "atomberg-technologies-limited",
+      "company": "Atomberg Technologies Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
@@ -5838,9 +5964,9 @@
       "subscription": null
     },
     {
-      "symbol": "AELNCD4",
-      "id": "adani-enterprises-limited",
-      "company": "Adani Enterprises Limited",
+      "symbol": "FIBE",
+      "id": "social-worth-technologies-limited",
+      "company": "Social Worth Technologies Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
@@ -5859,51 +5985,9 @@
       "subscription": null
     },
     {
-      "symbol": "ACOL",
-      "id": "aditya-creative-ornaments-limited",
-      "company": "Aditya Creative Ornaments Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": null,
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "MILEGEARS",
-      "id": "milestone-gears-limited",
-      "company": "Milestone Gears Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": null,
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "MEHTAHITEC",
-      "id": "mehta-hitech-industries-limited",
-      "company": "Mehta Hitech Industries Limited",
+      "symbol": "LALBABA",
+      "id": "lalbaba-engineering-limited",
+      "company": "Lalbaba Engineering Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
