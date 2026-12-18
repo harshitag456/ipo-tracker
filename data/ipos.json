@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T08:59:53.942Z",
+  "lastUpdated": "2026-12-18T15:39:32.440Z",
   "source": "nseindia.com",
   "ipos": [
     {
@@ -22,12 +22,12 @@
       "listingDate": "2026-12-23",
       "gmp": null,
       "subscription": {
-        "qib": 1.6896180085009318,
-        "nii": 9.066498190157388,
-        "bnii": 9.651508254733574,
-        "snii": 7.896477678130242,
-        "retail": 4.302348767438089,
-        "total": 4.605003515890238
+        "qib": 3.2264350138874973,
+        "nii": 16.18174170736049,
+        "bnii": 17.54532879694674,
+        "snii": 13.454566635753606,
+        "retail": 6.0940160515711685,
+        "total": 7.477570810633623
       }
     },
     {
@@ -50,12 +50,12 @@
       "listingDate": "2026-12-23",
       "gmp": null,
       "subscription": {
-        "qib": 2.9494165040569347,
-        "nii": 0.6608783932417654,
-        "bnii": 0.5771134121772928,
-        "snii": 0.8284083553707107,
-        "retail": 0.4825657724431386,
-        "total": 1.2243606878169717
+        "qib": 5.063644895162222,
+        "nii": 1.592754279154883,
+        "bnii": 1.5220824807202622,
+        "snii": 1.7340978760241248,
+        "retail": 1.0698353690918747,
+        "total": 2.313385602704803
       }
     },
     {
@@ -78,12 +78,12 @@
       "listingDate": "2026-12-24",
       "gmp": null,
       "subscription": {
-        "qib": 10.705818424566088,
-        "nii": 0.49663017356475303,
-        "bnii": 0.34601335113484644,
-        "snii": 0.7978638184245661,
-        "retail": 0.8671584970436773,
-        "total": 3.5988052641617396
+        "qib": 10.70649132176235,
+        "nii": 0.7120534045393858,
+        "bnii": 0.540720961281709,
+        "snii": 1.0547182910547397,
+        "retail": 1.0332954415411024,
+        "total": 3.7282281136753768
       }
     },
     {
@@ -106,12 +106,12 @@
       "listingDate": "2026-12-24",
       "gmp": null,
       "subscription": {
-        "qib": 0.22737333396513967,
-        "nii": 3.984529540376742,
-        "bnii": 3.602182508687336,
-        "snii": 4.749223780729396,
-        "retail": 1.8147490970145383,
-        "total": 1.8261661612271207
+        "qib": 0.2834866476233754,
+        "nii": 5.44177723790955,
+        "bnii": 5.111308405915835,
+        "snii": 6.102715054858383,
+        "retail": 2.1476844133050146,
+        "total": 2.3209335750044855
       }
     },
     {
@@ -135,11 +135,11 @@
       "gmp": null,
       "subscription": {
         "qib": 0,
-        "nii": 0.23732561390293858,
+        "nii": 0.23976662521579203,
         "bnii": 0.3424372440516706,
-        "snii": 0.027102092012722304,
-        "retail": 0.06635704725760884,
-        "total": 0.08475626198573402
+        "snii": 0.03442513202626091,
+        "retail": 0.07267304144184565,
+        "total": 0.08846897084409688
       }
     },
     {
@@ -163,11 +163,11 @@
       "gmp": null,
       "subscription": {
         "qib": 2.7587565399918543,
-        "nii": 1.5643347222657351,
-        "bnii": 2.1121432375700993,
-        "snii": 0.4687176916570068,
-        "retail": 0.3780193615088192,
-        "total": 1.312440418380454
+        "nii": 1.8509038503712523,
+        "bnii": 2.4335818791315518,
+        "snii": 0.6855477928506533,
+        "retail": 0.45874154668289824,
+        "total": 1.4142091812758186
       }
     },
     {
@@ -218,12 +218,12 @@
       "listingDate": "2026-12-28",
       "gmp": null,
       "subscription": {
-        "qib": 0.006201949090909091,
-        "nii": 4.450172156134567,
-        "bnii": 3.262789989750693,
-        "snii": 6.824938699593565,
-        "retail": 2.2125905192757367,
-        "total": 2.061675522050511
+        "qib": 0.007779141818181818,
+        "nii": 6.690565173571117,
+        "bnii": 5.139058236728265,
+        "snii": 9.79358193588266,
+        "retail": 2.9500811952234787,
+        "total": 2.9109556832733317
       }
     },
     {
@@ -247,11 +247,11 @@
       "gmp": null,
       "subscription": {
         "qib": 0,
-        "nii": 0.05,
+        "nii": 0.1,
         "bnii": null,
         "snii": null,
         "retail": null,
-        "total": 0.02
+        "total": 0.05
       }
     },
     {
@@ -272,6 +272,62 @@
       "closeDate": "2026-12-23",
       "allotmentDate": "2026-12-24",
       "listingDate": "2026-12-29",
+      "gmp": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "bnii": null,
+        "snii": null,
+        "retail": null,
+        "total": 0
+      }
+    },
+    {
+      "symbol": "KBUILD",
+      "id": "krishna-buildspace-limited",
+      "company": "Krishna Buildspace Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "upcoming",
+      "priceBand": {
+        "min": 129,
+        "max": 136
+      },
+      "lotSize": 110,
+      "issueSizeCr": 9900000,
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "allotmentDate": "2026-12-28",
+      "listingDate": "2026-12-30",
+      "gmp": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "bnii": null,
+        "snii": null,
+        "retail": null,
+        "total": 0
+      }
+    },
+    {
+      "symbol": "SDE",
+      "id": "sagar-defence-engineering-limited",
+      "company": "Sagar Defence Engineering Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "upcoming",
+      "priceBand": {
+        "min": 93,
+        "max": 98
+      },
+      "lotSize": 153,
+      "issueSizeCr": 1200,
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "allotmentDate": "2026-12-28",
+      "listingDate": "2026-12-30",
       "gmp": null,
       "subscription": {
         "qib": null,
