@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T09:22:19.441Z",
+  "lastUpdated": "2026-12-23T16:47:14.559Z",
   "source": "nseindia.com",
   "ipos": [
     {
@@ -51,11 +51,11 @@
       "gmp": null,
       "subscription": {
         "qib": 1.0038888888888888,
-        "nii": 0.4877037037037037,
-        "bnii": 0.492,
-        "snii": 0.4791111111111111,
-        "retail": 0.9976825396825397,
-        "total": 0.8901746031746032
+        "nii": 0.6063703703703703,
+        "bnii": 0.561,
+        "snii": 0.6971111111111111,
+        "retail": 1.1815873015873015,
+        "total": 1.0075555555555555
       }
     },
     {
@@ -78,12 +78,12 @@
       "listingDate": "2026-12-30",
       "gmp": null,
       "subscription": {
-        "qib": 4.130791414056971,
-        "nii": 0.2316062428748218,
-        "bnii": 0.17750492560873274,
-        "snii": 0.3398088833137257,
-        "retail": 0.8379502250383116,
-        "total": 0.21534460869301572
+        "qib": 6.141834602479445,
+        "nii": 0.294709826250236,
+        "bnii": 0.23518932832449385,
+        "snii": 0.41375082860010676,
+        "retail": 0.9445951705505036,
+        "total": 0.2516454543892551
       }
     },
     {
@@ -106,12 +106,68 @@
       "listingDate": "2026-12-30",
       "gmp": null,
       "subscription": {
-        "qib": 1.8346577279729535,
-        "nii": 2.858015611893125,
-        "bnii": 3.3828848521393935,
-        "snii": 1.8082767797381238,
-        "retail": 1.4741539862795496,
-        "total": 1.8736968201274502
+        "qib": 1.9193063690705208,
+        "nii": 4.387705991497254,
+        "bnii": 5.233546895806638,
+        "snii": 2.6960236161649593,
+        "retail": 1.90705770288412,
+        "total": 2.4421248034806307
+      }
+    },
+    {
+      "symbol": "OSWALCABLE",
+      "id": "oswal-cables-limited",
+      "company": "Oswal Cables Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "upcoming",
+      "priceBand": {
+        "min": 100,
+        "max": 106
+      },
+      "lotSize": 141,
+      "issueSizeCr": 300,
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "allotmentDate": "2026-12-31",
+      "listingDate": "2027-01-04",
+      "gmp": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "bnii": null,
+        "snii": null,
+        "retail": null,
+        "total": 0
+      }
+    },
+    {
+      "symbol": "SFIL",
+      "id": "shriram-food-industry-limited",
+      "company": "Shriram Food Industry Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "upcoming",
+      "priceBand": {
+        "min": 52,
+        "max": 57
+      },
+      "lotSize": 260,
+      "issueSizeCr": 26400000,
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "allotmentDate": "2026-12-31",
+      "listingDate": "2027-01-04",
+      "gmp": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "bnii": null,
+        "snii": null,
+        "retail": null,
+        "total": 0
       }
     },
     {
