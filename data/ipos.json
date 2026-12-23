@@ -1,63 +1,7 @@
 {
-  "lastUpdated": "2026-12-22T17:19:16.780Z",
+  "lastUpdated": "2026-12-23T09:22:19.441Z",
   "source": "nseindia.com",
   "ipos": [
-    {
-      "symbol": "ANJALILAB",
-      "id": "anjali-labtech-limited",
-      "company": "Anjali Labtech Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "open",
-      "priceBand": {
-        "min": 512,
-        "max": 539
-      },
-      "lotSize": 27,
-      "issueSizeCr": 925,
-      "openDate": "2026-12-18",
-      "closeDate": "2026-12-22",
-      "allotmentDate": "2026-12-23",
-      "listingDate": "2026-12-28",
-      "gmp": null,
-      "subscription": {
-        "qib": 178.4320044218182,
-        "nii": 112.05331440898439,
-        "bnii": 117.3357848818537,
-        "snii": 101.48836362823933,
-        "retail": 22.309347883531565,
-        "total": 86.14667178046078
-      }
-    },
-    {
-      "symbol": "NDRINVIT",
-      "id": "ndr-invit-trust",
-      "company": "NDR InvIT Trust",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "open",
-      "priceBand": {
-        "min": 144,
-        "max": 145
-      },
-      "lotSize": 0,
-      "issueSizeCr": 450,
-      "openDate": "2026-12-18",
-      "closeDate": "2026-12-22",
-      "allotmentDate": "2026-12-23",
-      "listingDate": "2026-12-28",
-      "gmp": null,
-      "subscription": {
-        "qib": 0.18,
-        "nii": 0.67,
-        "bnii": null,
-        "snii": null,
-        "retail": null,
-        "total": 0.4
-      }
-    },
     {
       "symbol": "ECOFUEL",
       "id": "eco-fuel-systems-india-limited",
@@ -106,12 +50,12 @@
       "listingDate": "2026-12-30",
       "gmp": null,
       "subscription": {
-        "qib": 0.3713888888888889,
-        "nii": 0.25585185185185183,
-        "bnii": 0.3338888888888889,
-        "snii": 0.09977777777777778,
-        "retail": 0.353015873015873,
-        "total": 0.33744444444444444
+        "qib": 1.0038888888888888,
+        "nii": 0.4877037037037037,
+        "bnii": 0.492,
+        "snii": 0.4791111111111111,
+        "retail": 0.9976825396825397,
+        "total": 0.8901746031746032
       }
     },
     {
@@ -134,12 +78,12 @@
       "listingDate": "2026-12-30",
       "gmp": null,
       "subscription": {
-        "qib": 0,
-        "nii": 0.06898352549527989,
-        "bnii": 0.042153504742843156,
-        "snii": 0.12264356992942727,
-        "retail": 0.3482988757705817,
-        "total": 0.08288206694751761
+        "qib": 4.130791414056971,
+        "nii": 0.2316062428748218,
+        "bnii": 0.17750492560873274,
+        "snii": 0.3398088833137257,
+        "retail": 0.8379502250383116,
+        "total": 0.21534460869301572
       }
     },
     {
@@ -162,12 +106,12 @@
       "listingDate": "2026-12-30",
       "gmp": null,
       "subscription": {
-        "qib": 1.33517270674484,
-        "nii": 0.4663032437826234,
-        "bnii": 0.5411673073540866,
-        "snii": 0.31657506648076394,
-        "retail": 0.3704530214221955,
-        "total": 0.6666265304773659
+        "qib": 1.8346577279729535,
+        "nii": 2.858015611893125,
+        "bnii": 3.3828848521393935,
+        "snii": 1.8082767797381238,
+        "retail": 1.4741539862795496,
+        "total": 1.8736968201274502
       }
     },
     {
@@ -197,6 +141,118 @@
         "retail": null,
         "total": 0
       }
+    },
+    {
+      "symbol": "CONCEPTIA",
+      "id": "conceptia-technologies-limited",
+      "company": "Conceptia Technologies Limited",
+      "exchange": "NSE SME",
+      "board": "SME",
+      "sector": "—",
+      "status": "upcoming",
+      "priceBand": {
+        "min": 77,
+        "max": 81
+      },
+      "lotSize": 0,
+      "issueSizeCr": 2601600,
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "allotmentDate": "2026-12-31",
+      "listingDate": "2027-01-04",
+      "gmp": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "bnii": null,
+        "snii": null,
+        "retail": null,
+        "total": 0
+      }
+    },
+    {
+      "symbol": "SILLVERTON",
+      "id": "sillverton-industries-limited",
+      "company": "Sillverton Industries Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 72,
+        "max": 72
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-23",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "SVATANTRA",
+      "id": "svatantra-microfin-limited",
+      "company": "Svatantra Microfin Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 110,
+        "max": 110
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-23",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "PFC2026",
+      "id": "power-finance-corporation-limited",
+      "company": "Power Finance Corporation Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-23",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "847IREDA36",
+      "id": "indian-renewable-energy-development-agency-limited",
+      "company": "Indian Renewable Energy Development Agency Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-23",
+      "gmp": null,
+      "subscription": null
     },
     {
       "symbol": "ADD",
@@ -839,27 +895,6 @@
       "priceBand": {
         "min": 114,
         "max": 114
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-12-11",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "PFC2026",
-      "id": "power-finance-corporation-limited",
-      "company": "Power Finance Corporation Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -1669,6 +1704,27 @@
       "subscription": null
     },
     {
+      "symbol": "SMT",
+      "id": "sahajanand-medical-technologies-limited",
+      "company": "Sahajanand Medical Technologies Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 344,
+        "max": 344
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-10-23",
+      "gmp": null,
+      "subscription": null
+    },
+    {
       "symbol": "ZETWERK",
       "id": "zetwerk-manufacturing-businesses-limited",
       "company": "Zetwerk Manufacturing Businesses Limited",
@@ -1721,27 +1777,6 @@
       "priceBand": {
         "min": 586,
         "max": 586
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-10-23",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "SMT",
-      "id": "sahajanand-medical-technologies-limited",
-      "company": "Sahajanand Medical Technologies Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 344,
-        "max": 344
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -4555,27 +4590,6 @@
       "subscription": null
     },
     {
-      "symbol": "734IREDA29",
-      "id": "indian-renewable-energy-development-agency-limited",
-      "company": "Indian Renewable Energy Development Agency Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-06-29",
-      "gmp": null,
-      "subscription": null
-    },
-    {
       "symbol": "AVIENCE",
       "id": "avience-biomedicals-limited",
       "company": "Avience Biomedicals Limited",
@@ -6041,9 +6055,30 @@
       "subscription": null
     },
     {
-      "symbol": "CARLINDIA",
-      "id": "carlsberg-india-limited",
-      "company": "Carlsberg India Limited",
+      "symbol": "ANJALILAB",
+      "id": "anjali-labtech-limited",
+      "company": "Anjali Labtech Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": null,
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "NDRINVIT",
+      "id": "ndr-invit-trust",
+      "company": "NDR InvIT Trust",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
@@ -6104,6 +6139,27 @@
       "subscription": null
     },
     {
+      "symbol": "CARLINDIA",
+      "id": "carlsberg-india-limited",
+      "company": "Carlsberg India Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": null,
+      "gmp": null,
+      "subscription": null
+    },
+    {
       "symbol": "UJINPHARMA",
       "id": "ujin-pharma-limited",
       "company": "Ujin Pharma Limited",
@@ -6128,48 +6184,6 @@
       "symbol": "HARITIND",
       "id": "harit-industries-limited",
       "company": "Harit Industries Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": null,
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "SILLVERTON",
-      "id": "sillverton-industries-limited",
-      "company": "Sillverton Industries Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": null,
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "SVATANTRA",
-      "id": "svatantra-microfin-limited",
-      "company": "Svatantra Microfin Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
