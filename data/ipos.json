@@ -1,35 +1,7 @@
 {
-  "lastUpdated": "2026-12-23T16:47:14.559Z",
+  "lastUpdated": "2026-12-24T09:39:44.219Z",
   "source": "nseindia.com",
   "ipos": [
-    {
-      "symbol": "ECOFUEL",
-      "id": "eco-fuel-systems-india-limited",
-      "company": "Eco Fuel Systems (India) Limited",
-      "exchange": "NSE SME",
-      "board": "SME",
-      "sector": "—",
-      "status": "open",
-      "priceBand": {
-        "min": 102,
-        "max": 108
-      },
-      "lotSize": 0,
-      "issueSizeCr": 6002400,
-      "openDate": "2026-12-21",
-      "closeDate": "2026-12-23",
-      "allotmentDate": "2026-12-24",
-      "listingDate": "2026-12-29",
-      "gmp": null,
-      "subscription": {
-        "qib": 0,
-        "nii": 0,
-        "bnii": 0,
-        "snii": 0,
-        "retail": null,
-        "total": 0
-      }
-    },
     {
       "symbol": "KBUILD",
       "id": "krishna-buildspace-limited",
@@ -50,12 +22,12 @@
       "listingDate": "2026-12-30",
       "gmp": null,
       "subscription": {
-        "qib": 1.0038888888888888,
-        "nii": 0.6063703703703703,
-        "bnii": 0.561,
-        "snii": 0.6971111111111111,
-        "retail": 1.1815873015873015,
-        "total": 1.0075555555555555
+        "qib": 1.194611111111111,
+        "nii": 6.599407407407408,
+        "bnii": 4.989444444444445,
+        "snii": 9.819333333333333,
+        "retail": 5.290222222222222,
+        "total": 4.400587301587302
       }
     },
     {
@@ -78,12 +50,12 @@
       "listingDate": "2026-12-30",
       "gmp": null,
       "subscription": {
-        "qib": 6.141834602479445,
-        "nii": 0.294709826250236,
-        "bnii": 0.23518932832449385,
-        "snii": 0.41375082860010676,
-        "retail": 0.9445951705505036,
-        "total": 0.2516454543892551
+        "qib": 1.3430045351137607,
+        "nii": 1.232365709923547,
+        "bnii": 0.9921566927684443,
+        "snii": 1.712783770459524,
+        "retail": 2.210219314604501,
+        "total": 1.471210192966289
       }
     },
     {
@@ -106,12 +78,12 @@
       "listingDate": "2026-12-30",
       "gmp": null,
       "subscription": {
-        "qib": 1.9193063690705208,
-        "nii": 4.387705991497254,
-        "bnii": 5.233546895806638,
-        "snii": 2.6960236161649593,
-        "retail": 1.90705770288412,
-        "total": 2.4421248034806307
+        "qib": 11.154098499049185,
+        "nii": 89.39362655808497,
+        "bnii": 108.06339036707621,
+        "snii": 52.05408643135815,
+        "retail": 12.37137819563654,
+        "total": 28.528351264526854
       }
     },
     {
@@ -225,6 +197,237 @@
         "retail": null,
         "total": 0
       }
+    },
+    {
+      "symbol": "HOTELPOLO",
+      "id": "hotel-polo-towers-limited",
+      "company": "Hotel Polo Towers Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 268,
+        "max": 268
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "APPLCONTNR",
+      "id": "appl-containers-limited",
+      "company": "APPL Containers Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 819,
+        "max": 819
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "CARLINDIA",
+      "id": "carlsberg-india-limited",
+      "company": "Carlsberg India Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 425,
+        "max": 425
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "UJINPHARMA",
+      "id": "ujin-pharma-limited",
+      "company": "Ujin Pharma Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 153,
+        "max": 153
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "HARITIND",
+      "id": "harit-industries-limited",
+      "company": "Harit Industries Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 120,
+        "max": 120
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "970IIFL28",
+      "id": "iifl-finance-limited",
+      "company": "IIFL Finance Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "970IIFL28",
+      "id": "iifl-finance-limited",
+      "company": "IIFL Finance Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "970IIFL28",
+      "id": "iifl-finance-limited",
+      "company": "IIFL Finance Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "970IIFL28",
+      "id": "iifl-finance-limited",
+      "company": "IIFL Finance Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "970IIFL28",
+      "id": "iifl-finance-limited",
+      "company": "IIFL Finance Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "970IIFL28",
+      "id": "iifl-finance-limited",
+      "company": "IIFL Finance Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-24",
+      "gmp": null,
+      "subscription": null
     },
     {
       "symbol": "SILLVERTON",
@@ -2022,132 +2225,6 @@
       "priceBand": {
         "min": 118,
         "max": 118
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-10-08",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "IIFL30",
-      "id": "iifl-finance-limited",
-      "company": "IIFL Finance Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-10-08",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "IIFL30",
-      "id": "iifl-finance-limited",
-      "company": "IIFL Finance Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-10-08",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "IIFL30",
-      "id": "iifl-finance-limited",
-      "company": "IIFL Finance Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-10-08",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "IIFL30",
-      "id": "iifl-finance-limited",
-      "company": "IIFL Finance Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-10-08",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "IIFL30",
-      "id": "iifl-finance-limited",
-      "company": "IIFL Finance Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-10-08",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "IIFL30",
-      "id": "iifl-finance-limited",
-      "company": "IIFL Finance Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -6111,6 +6188,27 @@
       "subscription": null
     },
     {
+      "symbol": "ECOFUEL",
+      "id": "eco-fuel-systems-india-limited",
+      "company": "Eco Fuel Systems (India) Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": null,
+      "gmp": null,
+      "subscription": null
+    },
+    {
       "symbol": "ANJALILAB",
       "id": "anjali-labtech-limited",
       "company": "Anjali Labtech Limited",
@@ -6135,111 +6233,6 @@
       "symbol": "NDRINVIT",
       "id": "ndr-invit-trust",
       "company": "NDR InvIT Trust",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": null,
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "HOTELPOLO",
-      "id": "hotel-polo-towers-limited",
-      "company": "Hotel Polo Towers Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": null,
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "APPLCONTNR",
-      "id": "appl-containers-limited",
-      "company": "APPL Containers Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": null,
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "CARLINDIA",
-      "id": "carlsberg-india-limited",
-      "company": "Carlsberg India Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": null,
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "UJINPHARMA",
-      "id": "ujin-pharma-limited",
-      "company": "Ujin Pharma Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": null,
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "HARITIND",
-      "id": "harit-industries-limited",
-      "company": "Harit Industries Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
