@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T21:15:52.726Z",
+  "lastUpdated": "2026-12-29T10:15:43.023Z",
   "source": "nseindia.com",
   "ipos": [
     {
@@ -22,12 +22,12 @@
       "listingDate": "2027-01-04",
       "gmp": null,
       "subscription": {
-        "qib": 0.17076725487628988,
-        "nii": 0.41267970797454134,
-        "bnii": 0.36038538936727815,
-        "snii": 0.5172683451890677,
-        "retail": 0.5609514226881318,
-        "total": 0.4196046190600652
+        "qib": 0.342314268907266,
+        "nii": 1.3734874578809435,
+        "bnii": 1.1242453669037813,
+        "snii": 1.8719716398352677,
+        "retail": 1.526447357864898,
+        "total": 1.1616250621969253
       }
     },
     {
@@ -50,12 +50,12 @@
       "listingDate": "2027-01-04",
       "gmp": null,
       "subscription": {
-        "qib": 15.604942965779468,
-        "nii": 8.038216861151174,
-        "bnii": 11.52675681612975,
-        "snii": 1.0611355790134493,
-        "retail": 0.48490494296577946,
-        "total": 2.8207833333333334
+        "qib": 15.741368821292776,
+        "nii": 12.531031860495608,
+        "bnii": 17.472326112998157,
+        "snii": 2.648441411884281,
+        "retail": 1.9994296577946769,
+        "total": 5.18505
       }
     },
     {
@@ -78,12 +78,12 @@
       "listingDate": "2027-01-04",
       "gmp": null,
       "subscription": {
-        "qib": 0.6625303399932063,
-        "nii": 5.231439541323122,
-        "bnii": 7.254492789426551,
-        "snii": 1.1853330451162647,
-        "retail": 0.6338140382299354,
-        "total": 1.6272241608251243
+        "qib": 0.783080011116944,
+        "nii": 8.139342247475527,
+        "bnii": 10.297269555013433,
+        "snii": 3.823487632399716,
+        "retail": 2.029963869931754,
+        "total": 2.9828638483154744
       }
     },
     {
@@ -113,6 +113,111 @@
         "retail": null,
         "total": 0
       }
+    },
+    {
+      "symbol": "ECOFUEL",
+      "id": "eco-fuel-systems-india-limited",
+      "company": "Eco Fuel Systems (India) Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 108,
+        "max": 108
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-29",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "SCL004",
+      "id": "sammaan-capital-limited",
+      "company": "Sammaan Capital Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-29",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "SCL003",
+      "id": "sammaan-capital-limited",
+      "company": "Sammaan Capital Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-29",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "SCL19325A",
+      "id": "sammaan-capital-limited",
+      "company": "Sammaan Capital Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-29",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "SCL19325A",
+      "id": "sammaan-capital-limited",
+      "company": "Sammaan Capital Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2026-12-29",
+      "gmp": null,
+      "subscription": null
     },
     {
       "symbol": "ANJALILAB",
@@ -2981,90 +3086,6 @@
       "priceBand": {
         "min": 182,
         "max": 182
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-09-16",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "SCL004",
-      "id": "sammaan-capital-limited",
-      "company": "Sammaan Capital Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-09-16",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "SCL003",
-      "id": "sammaan-capital-limited",
-      "company": "Sammaan Capital Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-09-16",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "SCL19325A",
-      "id": "sammaan-capital-limited",
-      "company": "Sammaan Capital Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-09-16",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "SCL19325A",
-      "id": "sammaan-capital-limited",
-      "company": "Sammaan Capital Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -6170,27 +6191,6 @@
       "symbol": "KBUILD",
       "id": "krishna-buildspace-limited",
       "company": "Krishna Buildspace Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": null,
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "ECOFUEL",
-      "id": "eco-fuel-systems-india-limited",
-      "company": "Eco Fuel Systems (India) Limited",
       "exchange": "NSE, BSE",
       "board": "Mainboard",
       "sector": "—",
