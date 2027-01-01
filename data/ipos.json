@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T17:43:28.677Z",
+  "lastUpdated": "2027-01-01T10:29:04.312Z",
   "source": "nseindia.com",
   "ipos": [
     {
@@ -113,6 +113,69 @@
         "retail": null,
         "total": 0
       }
+    },
+    {
+      "symbol": "888TCL28",
+      "id": "tata-capital-limited",
+      "company": "Tata Capital Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 0,
+        "max": 0
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2027-01-01",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "1140VIES30",
+      "id": "vision-infra-equipment-solutions-limited",
+      "company": "Vision Infra Equipment Solutions Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 100000,
+        "max": 100000
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2027-01-01",
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "symbol": "116AFIL29B",
+      "id": "akme-fintrade-india-limited",
+      "company": "Akme Fintrade (India) Limited",
+      "exchange": "NSE, BSE",
+      "board": "Mainboard",
+      "sector": "—",
+      "status": "listed",
+      "priceBand": {
+        "min": 10000,
+        "max": 10000
+      },
+      "lotSize": 0,
+      "issueSizeCr": 0,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "listingDate": "2027-01-01",
+      "gmp": null,
+      "subscription": null
     },
     {
       "symbol": "CHOLAFIN",
@@ -850,27 +913,6 @@
       "subscription": null
     },
     {
-      "symbol": "877TACA29",
-      "id": "tata-capital-limited",
-      "company": "Tata Capital Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 0,
-        "max": 0
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-12-21",
-      "gmp": null,
-      "subscription": null
-    },
-    {
       "symbol": "ATOMBERG",
       "id": "atomberg-technologies-limited",
       "company": "Atomberg Technologies Limited",
@@ -1427,27 +1469,6 @@
       "priceBand": {
         "min": 65,
         "max": 65
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-12-09",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "115AFIL28B",
-      "id": "akme-fintrade-india-limited",
-      "company": "Akme Fintrade (India) Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 10000,
-        "max": 10000
       },
       "lotSize": 0,
       "issueSizeCr": 0,
@@ -3548,27 +3569,6 @@
       "priceBand": {
         "min": 100,
         "max": 100
-      },
-      "lotSize": 0,
-      "issueSizeCr": 0,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "listingDate": "2026-09-01",
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "symbol": "1150VIES30",
-      "id": "vision-infra-equipment-solutions-limited",
-      "company": "Vision Infra Equipment Solutions Limited",
-      "exchange": "NSE, BSE",
-      "board": "Mainboard",
-      "sector": "—",
-      "status": "listed",
-      "priceBand": {
-        "min": 100000,
-        "max": 100000
       },
       "lotSize": 0,
       "issueSizeCr": 0,
